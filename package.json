@@ -1,0 +1,15 @@
+{
+  "name": "document360-migration",
+  "version": "1.0.0",
+  "description": "Word Document to Document360 Migration Tool",
+  "main": "migrate.js",
+  "scripts": {
+    "start": "node migrate.js"
+  },
+  "dependencies": {
+    "mammoth": "^1.6.0",
+    "axios": "^1.6.0"
+  },
+  "author": "Koushick M",
+  "license": "MIT"
+}
