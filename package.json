@@ -7,9 +7,10 @@
     "start": "node migrate.js"
   },
   "dependencies": {
-    "mammoth": "^1.6.0",
-    "axios": "^1.6.0"
+    "axios": "^1.6.0",
+    "dotenv": "^17.3.1",
+    "mammoth": "^1.6.0"
   },
-  "author": "Koushick M",
+  "author": "Madesh N",
   "license": "MIT"
 }

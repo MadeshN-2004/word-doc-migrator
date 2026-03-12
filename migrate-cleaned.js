@@ -1,13 +1,14 @@
 const mammoth = require("mammoth");
 const axios = require("axios");
 const fs = require("fs");
+require('dotenv').config();
 
 // Configuration
 const API_URL = "https://apihub.document360.io/v2/Articles";
 const API_TOKEN = process.env.DOCUMENT360_API_TOKEN || "YOUR_API_TOKEN_HERE";
 const USER_ID = "9bc90a13-4c7a-45e6-b51d-839bc3a5a209";
 const PROJECT_VERSION_ID = "8de99e99-94af-4315-9047-8fd5f90b2f8d";
-const DOCX_FILE = "docx_migration_test_file.docx";
+const DOCX_FILE = "docx_migration_test_file (1).docx";
 
 // Clean and simplify HTML content
 function cleanHtml(html) {

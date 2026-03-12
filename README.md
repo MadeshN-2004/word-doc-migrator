@@ -3,6 +3,9 @@
 ## Overview
 This application reads Microsoft Word documents (.docx), converts them to HTML, and uploads the content to Document360 via API.
 
+## Author
+Madesh N - Migration Intern Assessment - Kovai.co
+
 ## Setup
 
 ### Prerequisites
@@ -86,4 +89,4 @@ node test-token.js
 - `.env` file is gitignored
 
 ## Author
-Koushick M - Migration Intern Assessment - Kovai.co
+Madesh N - Migration Intern Assessment - Kovai.co
